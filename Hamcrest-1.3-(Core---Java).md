@@ -13,6 +13,8 @@ Copied `nebula\origins\hamcrest_1.3\JavaHamcrest-hamcrest-java-1.3\hamcrest-core
 ***
 **Runtime Dependency Checks**
 
+`ClassNotFoundException`: none.
+
 `ClassLoader`: none.
 
 `Class.forName(...)`: none.
@@ -22,6 +24,7 @@ Copied `nebula\origins\hamcrest_1.3\JavaHamcrest-hamcrest-java-1.3\hamcrest-core
 `URLClassLoader`: none.
 
 `javax.management.loading`: none.
+
 
 ***
 **Cleanup**
