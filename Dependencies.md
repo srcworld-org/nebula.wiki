@@ -1,7 +1,7 @@
 
 | Artifact      | Language Level|   Dep                   |
 | ------------- | ------------- | ------------------------|
-| Ant 1.5.1     | < 5           | ???                     |
+| Ant 1.5.1     | < 1.4           | ???                     |
 | Hamcrest 1.3  | ?             | Qdox 1.12               |
 | Hamcrest 1.1  | ?             | Qdox 1.6.1              |
 | JUnit 4.12    | > 1.4         | Hamcrest 1.3            |
